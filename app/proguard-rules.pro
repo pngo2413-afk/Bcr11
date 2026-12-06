@@ -1,0 +1,3 @@
+-keep class com.bptabletracker.app.data.local.** { *; }
+-keep class com.google.mlkit.vision.text.** { *; }
+-dontwarn com.google.mlkit.**
